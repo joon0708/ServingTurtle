@@ -1,0 +1,8 @@
+digraph G {
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 9.688\nBuffer length: 3.2\nMost recent transform: 1757469459.856918\nOldest transform: 1757469456.656962\n"];
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 20.417\nBuffer length: 2.4\nMost recent transform: 1757469458.922282\nOldest transform: 1757469456.52231\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1757469458.9986532"[ shape=plaintext ] ;
+}->"map";
+}

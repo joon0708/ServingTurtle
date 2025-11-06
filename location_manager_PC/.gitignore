@@ -1,0 +1,32 @@
+# Build directories
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ROS2 specific
+*.bag
+*.db3
+*.yaml.bak
+
+# Temporary files
+*.tmp
+*.temp
